@@ -1,0 +1,13 @@
+{
+  "name": "code-reviewer-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "backend": "npm --prefix BackEnd start",
+    "frontend": "npm --prefix frontend start"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
